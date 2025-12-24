@@ -1,0 +1,8 @@
+// Mongo Cluster Data 
+username = migrant88-admin
+password = X5cYQbWn3Elx6vHe
+
+Connnection String = mongodb+srv://migrant88-admin:X5cYQbWn3Elx6vHe@migrant88-cluster.ulrkhzq.mongodb.net/?appName=migrant88-cluster
+
+
+
