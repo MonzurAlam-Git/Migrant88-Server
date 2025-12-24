@@ -1,6 +1,4 @@
-Here is a professionally structured `README.md` for your project. Since it is a server-side application for the **Migrant88** platform, this template includes sections for technologies commonly used in Node.js/Express environments (like MongoDB, JWT, and CORS).
 
----
 
 # Migrant88 Server
 
